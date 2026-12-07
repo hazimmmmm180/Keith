@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Background – Keith Laurence</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">   <!-- the CSS file -->
+</head>
+
+<body>
+
+<!-- ===== HEADER (same on every page) ===== -->
+<header>
+  <a class="logo" href="index.html">keith.laurence</a>
+
+  <nav>
+    <a href="index.html">Index</a>
+    <a href="background.html" class="active">Background</a>
+    <a href="achievement.html">Achievement</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- The clock. js/script.js fills in these two boxes. -->
+  <div id="clock">
+    <span id="time">--:--:--</span>
+    <span id="date">Loading...</span>
+  </div>
+</header>
+
+
+<!-- ===== BACKGROUND PAGE ===== -->
+<section>
+  <div class="wrap">
+
+  <h2>Background</h2>
+  <p class="intro">His personal details, where he studies, his hobbies and the tools he uses.</p>
+
+  <!-- Biodata: change the values on the right. Delete or copy a <div class="bio-row"> line to remove or add a detail. -->
+  <div class="box biodata-box">
+    <h3>🪪 Biodata</h3>
+    <div class="biodata">
+      <div class="bio-row"><span>Full name</span><b>Keith Laurence</b></div>
+      <div class="bio-row"><span>Nickname</span><b>Keith</b></div>
+      <div class="bio-row"><span>Date of birth</span><b>13 August 2006</b></div>
+      <div class="bio-row"><span>Age</span><b>20 Years Old</b></div>
+      <div class="bio-row"><span>Hometown</span><b>Bintulu, Sarawak</b></div>
+      <div class="bio-row"><span>Nationality</span><b>Malaysian</b></div>
+      <div class="bio-row"><span>Languages</span><b>Bahasa Melayu 1, English 2</b></div>
+      <div class="bio-row"><span>Institution</span><b>UiTM Samarahan</b></div>
+      <div class="bio-row"><span>Programme</span><b>Diploma in Information Management</b></div>
+      <div class="bio-row"><span>Current semester</span><b>Semester 5</b></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div>
+      <div class="story">
+        <h3>My story</h3>
+        <!-- Write your friend's story here. Add or remove <p> lines as you like. -->
+        <p>Keith Laurence is a student at UiTM Samarahan, currently in semester 5 of the Diploma in Information Management. He is curious and creative, and enjoys turning ideas into websites, designs and small projects that people can really use.</p>
+        <p>In his course he learns how to organise, manage and share information well.</p>
+        <p>Outside class he volunteers, joins competitions and listens to far too much music.</p>
+      </div>
+
+      <div class="timeline">
+        <div><span>Now – Semester 5</span><b>Diploma in Information Management, UiTM Samarahan</b></div>
+        <div><span>2020 – 2021</span><b>Sijil Pelajaran Malaysia (SPM)</b></div>
+        <div><span>2019</span><b>Built his first website</b></div>
+      </div>
+    </div>
+
+    <div>
+      <h3>Skills</h3>
+      <!-- value = how good (0 to 100) -->
+      <div class="skill"><p><span>HTML &amp; CSS</span><span>90%</span></p><meter min="0" max="100" value="90"></meter></div>
+      <div class="skill"><p><span>JavaScript</span><span>75%</span></p><meter min="0" max="100" value="75"></meter></div>
+      <div class="skill"><p><span>UI / UX design</span><span>80%</span></p><meter min="0" max="100" value="80"></meter></div>
+      <div class="skill"><p><span>Communication</span><span>92%</span></p><meter min="0" max="100" value="92"></meter></div>
+
+      <h3 style="margin-top:20px">Tools</h3>
+      <div class="tools">
+        <span>VS Code</span><span>Figma</span><span>Canva</span><span>Photoshop</span><span>Git</span><span>Office</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hobbies: one <div class="hobby"> = one hobby. Change the emoji and the name. -->
+  <h3 class="sec">🎯 Hobbies &amp; interests</h3>
+  <div class="hobbies">
+    <div class="hobby"><span>🎵</span>Listening to music</div>
+    <div class="hobby"><span>⚽</span>Sports</div>
+    <div class="hobby"><span>🎮</span>Gaming</div>
+    <div class="hobby"><span>🍜</span>Trying new food</div>
+  </div>
+
+  <!-- Favourites: change the text on the right of each line. -->
+  <h3 class="sec">⭐ Favourites</h3>
+  <div class="favs">
+    <div class="fav"><small>Favourite food</small><b>Your friend’s favourite food</b></div>
+    <div class="fav"><small>Favourite colour</small><b>Your friend’s favourite colour</b></div>
+    <div class="fav"><small>Favourite song</small><b>Your friend’s favourite song</b></div>
+    <div class="fav"><small>Favourite quote</small><b>“Write his favourite quote here.”</b></div>
+  </div>
+  </div>
+</section>
+
+
+<!-- ===== FOOTER (same on every page) ===== -->
+<footer>
+  © 2026 Keith Laurence. This website was developed to fulfil the requirement of IMD318.
+</footer>
+
+<script src="js/script.js"></script>   <!-- the JavaScript file (clock + music) -->
+</body>
+</html>

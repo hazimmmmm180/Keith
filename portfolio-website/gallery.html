@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gallery – Keith Laurence</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">   <!-- the CSS file -->
+</head>
+
+<body>
+
+<!-- ===== HEADER (same on every page) ===== -->
+<header>
+  <a class="logo" href="index.html">keith.laurence</a>
+
+  <nav>
+    <a href="index.html">Index</a>
+    <a href="background.html">Background</a>
+    <a href="achievement.html">Achievement</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- The clock. js/script.js fills in these two boxes. -->
+  <div id="clock">
+    <span id="time">--:--:--</span>
+    <span id="date">Loading...</span>
+  </div>
+</header>
+
+
+<!-- ===== GALLERY PAGE ===== -->
+<section>
+  <div class="wrap">
+
+  <h2>Gallery</h2>
+  <p class="intro">Photos and one video, kept in separate groups.</p>
+
+  <h3 class="group">📷 Photos</h3>
+  <div class="gallery">
+    <!-- Photo: replace the emoji with <img src="photos/photo1.jpg" alt="Photo 1"> -->
+    <div class="tile">📷</div>
+    <div class="tile two-tone">📷</div>
+    <div class="tile">📷</div>
+    <div class="tile two-tone">📷</div>
+    <div class="tile">📷</div>
+    <div class="tile two-tone">📷</div>
+  </div>
+
+  <h3 class="group">🎬 Video</h3>
+  <div class="video-card">
+    <!-- To use your video: save it as videos/video1.mp4 (or change the name in src below). -->
+    <div class="video-frame empty">
+      <video controls preload="metadata" src="videos/video1.mp4"></video>
+      <div class="video-empty">
+        <div class="play-icon">▶</div>
+        <b>Your video will appear here</b>
+        <small>Save it as videos/video1.mp4</small>
+      </div>
+    </div>
+    <div class="video-info">
+      <div>
+        <h3>Video title goes here</h3>
+        <p>Write one or two lines about the video.</p>
+      </div>
+      <div class="video-tags"><span>🎓 UiTM Samarahan</span><span>📅 2026</span></div>
+    </div>
+  </div>
+  </div>
+</section>
+
+
+<!-- ===== FOOTER (same on every page) ===== -->
+<footer>
+  © 2026 Keith Laurence. This website was developed to fulfil the requirement of IMD318.
+</footer>
+
+<script src="js/script.js"></script>   <!-- the JavaScript file (clock + music) -->
+</body>
+</html>
